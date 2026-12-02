@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding:0;
+
+}:root{
+    --bege-claro: #ffadadff;
+    --amarelo-claro: #ffd6a5ff;
+    --creme: #fdffb6ff;
+    --verde-agua: #caffbfff;
+    --azul-bebe: #9bf6ffff;
+    --azul-bebe-claro: #a0c4ffff;
+    --roxo-mirtilo: #bdb2ffff;
+    --porcelana: #fffffcff;
+    
+}
+header{
+    background-color: var(--azul-bebe);
+    padding: 20px;
+    text-align: center;
+}
+body{
+    background-color: var(--bege-claro);
+    text-align: center;
+}
+.titulo-poema{
+    font-size: 32px;
+    
+}
+footer{background-color: var(--porcelana);}
